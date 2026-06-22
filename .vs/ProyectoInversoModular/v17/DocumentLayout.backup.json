@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\valer\\OneDrive\\IS-2026\\Arquitectura\\ProyectoInversoModular\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C396F5F-B7DE-4354-AC66-1B73F40F0038}|ProyectoInversoModular.vcxproj|C:\\Users\\valer\\OneDrive\\IS-2026\\Arquitectura\\ProyectoInversoModular\\inverso_modular.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{2C396F5F-B7DE-4354-AC66-1B73F40F0038}|ProyectoInversoModular.vcxproj|solutionrelative:inverso_modular.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "inverso_modular.asm",
+              "DocumentMoniker": "C:\\Users\\valer\\OneDrive\\IS-2026\\Arquitectura\\ProyectoInversoModular\\inverso_modular.asm",
+              "RelativeDocumentMoniker": "inverso_modular.asm",
+              "ToolTip": "C:\\Users\\valer\\OneDrive\\IS-2026\\Arquitectura\\ProyectoInversoModular\\inverso_modular.asm",
+              "RelativeToolTip": "inverso_modular.asm",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-22T16:29:51.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
